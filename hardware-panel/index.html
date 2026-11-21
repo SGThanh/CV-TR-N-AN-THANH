@@ -1,0 +1,21 @@
+<!doctype html><html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Network Hardware Panel</title>  <script type="module" crossorigin src="./assets/index-aJ_cLxwk.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CF2Cqd-7.css?v=20261120-2">
+<style>#root .text-slate-800{color:#1e293b!important}#root .text-slate-900{color:#0f172a!important}#root .text-slate-600{color:#475569!important}</style></head><body><div id="root"></div><script>
+(function(){
+  const clean = () => {
+    const heading = document.querySelector('#root h1');
+    if (heading) {
+      const header = heading.closest('div.flex.flex-col');
+      if (header) header.style.setProperty('display','none','important');
+    }
+    const disableButton = Array.from(document.querySelectorAll('#root button')).find(b => b.textContent.includes('Disable'));
+    if (disableButton) {
+      const telemetry = disableButton.closest('div.p-5');
+      if (telemetry) telemetry.style.setProperty('display','none','important');
+    }
+  };
+  const root = document.getElementById('root');
+  if (root) new MutationObserver(clean).observe(root,{childList:true,subtree:true});
+  clean();
+})();
+</script></body></html>

@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trần Đan Thanh — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..900&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="backdrop"></div>
+
+<div class="content">
+
+  <header>
+    <div class="container-max px-6 md:px-10 py-4 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2">
+        <span class="status-dot"></span>
+        <span class="serif text-base font-medium tracking-tight">Đan Thanh</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm">
+        <a href="#du-an" class="nav-link">Dự án</a>
+        <a href="#hanh-trinh" class="nav-link">Hành trình</a>
+        <a href="#chung-chi" class="nav-link">Chứng chỉ</a>
+        <a href="#ky-nang" class="nav-link">Kỹ năng</a>
+        <a href="#ha-tang-mang" class="nav-link">Hạ tầng mạng</a>
+        <a href="#lien-he" class="nav-link">Liên hệ</a>
+      </nav>
+      <a id="download-cv-top" href="assets/CV-Tran-Dan-Thanh.pdf" download="CV-Tran-Dan-Thanh.pdf" class="btn-outline text-sm px-4 py-2 rounded-full">Tải CV PDF</a>
+    </div>
+<nav class="mobile-nav" aria-label="Điều hướng nhanh"><a href="#du-an">Dự án</a><a href="#hanh-trinh">Hành trình</a><a href="#chung-chi">Chứng chỉ</a><a href="#ky-nang">Kỹ năng</a><a href="#ha-tang-mang">Thiết bị</a><a href="#lien-he">Liên hệ</a></nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="top" class="hero-section">
+    <canvas id="particle-canvas"></canvas>
+
+    <div class="container-max px-6 md:px-10 hero-content">
+      <div class="reveal">
+        <p class="mono text-sm mb-3" style="color:var(--amber)">Chào, tôi là</p>
+        <h1 class="serif hero-name">Trần Đan<br>Thanh</h1>
+        <p class="mt-5 text-base md:text-lg max-w-lg" style="color:var(--ink-dim)">
+          IT Operations <span class="mono">·</span> IT Infrastructure <span class="mono">·</span> Network &amp; Systems.
+          <span class="hero-intro-copy">Tôi trực tiếp triển khai hạ tầng, xử lý sự cố và xây dựng công cụ nội bộ — từ giám sát mạng đến quản lý tài sản — để hệ thống vận hành ổn định hơn.</span>
+        </p>
+        <div class="flex flex-wrap gap-4 mt-8">
+          <a href="#du-an" class="btn-primary px-6 py-3 rounded-full text-sm">Xem dự án đã triển khai</a>
+          <a id="download-cv" href="assets/CV-Tran-Dan-Thanh.pdf" download="CV-Tran-Dan-Thanh.pdf" class="btn-outline px-6 py-3 rounded-full text-sm">Tải CV PDF</a>
+        </div>
+        <div class="mt-14 hidden md:block">
+          <div class="scroll-cue"></div>
+        </div>
+      </div>
+
+      <div class="relative reveal">
+        <div class="hero-photo-stage">
+          <div class="glow-blob amber"></div>
+          <div class="glow-blob blue"></div>
+          <div class="hero-photo-frame">
+            <div id="hero-photo-panel" class="hero-photo-panel">
+              <img id="hero-photo" src="assets/portrait.jpg" alt="Trần Đan Thanh">
+              <div class="hero-photo-vignette"></div>
+              <div class="hero-sweep"></div>
+              <div id="hero-spotlight"></div>
+            </div>
+          </div>
+          <div class="floating-chip" style="top:-14px; left:-10px; animation-delay:1.4s;">Chủ động triển khai</div>
+          <div class="floating-chip" style="bottom:-14px; right:-10px; animation-delay:1.65s;">Hands-on IT Operations</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap py-4">
+    <div class="marquee-track mono">
+      <span><b>WINDOWS SERVER</b> · ACTIVE DIRECTORY · <b>AZURE</b> · MICROSOFT 365 · ERP · MES · BMS · <b>BCP</b> · MẠNG LAN / WAN · QUẢN LÝ DỰ ÁN · </span>
+      <span><b>WINDOWS SERVER</b> · ACTIVE DIRECTORY · <b>AZURE</b> · MICROSOFT 365 · ERP · MES · BMS · <b>BCP</b> · MẠNG LAN / WAN · QUẢN LÝ DỰ ÁN · </span>
+    </div>
+  </div>
+
+  <!-- FEATURED WORK -->
+  <section id="du-an" class="container-max px-6 md:px-10 py-16 md:py-20 featured-work">
+    <div class="reveal mb-10">
+      <p class="mono text-sm mb-2" style="color:var(--amber)">ZMVN · IT OPERATIONS</p>
+      <h2 class="serif text-2xl md:text-3xl">Không chỉ xử lý sự cố — tôi xây dựng giải pháp để công việc vận hành tốt hơn.</h2>
+      <p class="text-sm mt-4 max-w-2xl" style="color:var(--ink-dim)">Là đầu mối IT duy nhất tại Việt Nam, tôi trực tiếp phát triển và đưa các công cụ nội bộ vào sử dụng, từ giám sát hạ tầng đến quản lý tài sản.</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-4">
+      <article class="work-card reveal">
+        <div class="work-index mono">01 / OPERATIONS</div>
+        <div class="work-icon">01</div>
+        <h3 class="text-lg font-semibold mt-5">ZERO IT Operations Portal</h3>
+        <p class="text-sm mt-2" style="color:var(--ink-dim)">Tự xây dựng và đưa vào sử dụng portal nội bộ, tập trung theo dõi hạ tầng IT, thiết bị mạng và các thông tin phục vụ vận hành văn phòng.</p>
+        <div class="work-tags"><span>Internal tool</span><span>IT operations</span><span>Infrastructure</span></div><span class="work-status"><i></i> Đã triển khai và đưa vào sử dụng</span></article>
+      <article class="work-card reveal">
+        <div class="work-index mono">02 / NETWORK</div>
+        <div class="work-icon">02</div>
+        <h3 class="text-lg font-semibold mt-5">MikroTik Network Monitoring</h3>
+        <p class="text-sm mt-2" style="color:var(--ink-dim)">Trực tiếp tích hợp API MikroTik và xây dựng màn hình theo dõi router, UniFi U7 Pro, băng thông cùng PC livestream — giúp chủ động quan sát tình trạng kết nối.</p>
+        <div class="work-tags"><span>RouterOS API</span><span>UniFi</span><span>Network monitoring</span></div><span class="work-status"><i></i> Đã triển khai và đưa vào sử dụng</span></article>
+      <article class="work-card reveal">
+        <div class="work-index mono">03 / ASSET CONTROL</div>
+        <div class="work-icon">03</div>
+        <h3 class="text-lg font-semibold mt-5">IT Asset Management</h3>
+        <p class="text-sm mt-2" style="color:var(--ink-dim)">Tự xây dựng phần mềm quản lý tài sản cho 45 nhân viên, hỗ trợ bàn giao khi onboarding/offboarding, biểu mẫu in và kiểm kê định kỳ theo quý.</p>
+        <div class="work-tags"><span>45 nhân viên</span><span>Onboarding / Offboarding</span><span>Kiểm kê theo quý</span></div><span class="work-status"><i></i> Đã triển khai và đưa vào sử dụng</span></article>
+    </div>
+    <div class="connectivity-card reveal mt-5">
+      <div>
+        <p class="mono text-xs mb-2" style="color:var(--amber)">INFRASTRUCTURE TEST · UBUNTU / CLOUD / VPN</p>
+        <h3 class="font-semibold">Kiểm thử mô hình kết nối Việt Nam – Mỹ</h3>
+        <p class="text-sm mt-2" style="color:var(--ink-dim)">Trực tiếp dựng máy chủ Ubuntu, vẽ topology và kiểm tra mô hình máy chủ tại Việt Nam nhận kết nối, sau đó kết nối site-to-site VPN đến máy chủ tại Mỹ qua Cloudflare để đánh giá độ ổn định.</p>
+      </div>
+      <div class="connectivity-flow mono" aria-label="Luồng kết nối thử nghiệm">
+        <span>VN / Ubuntu</span><b>→</b><span>Cloudflare</span><b>→</b><span>Site-to-site VPN</span><b>→</b><span>US Server</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- NETWORK HARDWARE SHOWCASE: device selector + animated front panel only -->
+  <section id="ha-tang-mang" class="container-max px-6 md:px-10 py-8 network-showcase" aria-label="Network hardware showcase">
+    <div class="network-showcase-frame">
+      <iframe src="hardware-panel/index.html?v=20261120-3" title="Animated network device front panels" loading="eager" scrolling="no"></iframe>
+    </div>
+  </section>
+
+  <!-- ABOUT / STATS -->
+  <section class="container-max px-6 md:px-10 py-16 md:py-24">
+    <div class="grid md:grid-cols-12 gap-10">
+      <div class="md:col-span-6 reveal">
+        <p class="mono text-xs mb-4" style="color:var(--amber)">CÁCH TÔI TẠO RA GIÁ TRỊ</p>
+        <h2 class="serif text-2xl md:text-3xl leading-snug">
+          Từ hỗ trợ người dùng đến triển khai hạ tầng — tôi luôn muốn hiểu vấn đề đến nơi, tìm cách xử lý phù hợp và tự tay đưa giải pháp vào sử dụng.
+        </h2>
+      </div>
+      <div class="md:col-span-6 reveal">
+        <p class="mb-8" style="color:var(--ink-dim)">
+          Tôi có nền tảng từ IT Helpdesk và hạ tầng CNTT, sau đó mở rộng sang triển khai dự án và vận hành hệ thống. Trong công việc, tôi thường chủ động nhận diện điểm chưa ổn, đề xuất cách làm và trực tiếp phối hợp hoặc thực hiện để giải quyết đến cùng.
+        </p>
+        <div class="impact-stats">
+          <div>
+            <div class="stat-num">1</div>
+            <div class="text-xs mt-1" style="color:var(--ink-dim)">Đầu mối IT tại Việt Nam</div>
+          </div>
+          <div>
+            <div class="stat-num">4</div>
+            <div class="text-xs mt-1" style="color:var(--ink-dim)">Chứng chỉ chuyên môn</div>
+          </div>
+          <div>
+            <div class="stat-num">3</div>
+            <div class="text-xs mt-1" style="color:var(--ink-dim)">Giải pháp nội bộ đã đưa vào dùng</div>
+          </div>
+          <div><div class="stat-num">45</div><div class="text-xs mt-1" style="color:var(--ink-dim)">Nhân viên trong hệ thống tài sản</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY / CAREER JOURNEY -->
+  <section id="hanh-trinh" class="container-max px-6 md:px-10 py-6 md:py-10">
+    <div class="reveal mb-2">
+      <p class="mono text-sm mb-2" style="color:var(--amber)">Hành trình sự nghiệp</p>
+      <h2 class="serif text-2xl md:text-3xl">Hành trình từ kỹ thuật đến vận hành</h2>
+    </div>
+
+    <!-- Milestone chart -->
+    <div class="reveal mb-16 md:mb-20 overflow-x-auto">
+      <svg id="milestone-svg" viewBox="0 0 1000 150" class="w-full" style="min-width:640px;" preserveAspectRatio="xMidYMid meet">
+        <line x1="20" y1="80" x2="980" y2="80" stroke="var(--line)" stroke-width="2"/>
+        <path id="milestone-progress" d="M20,80 L980,80" stroke="var(--amber)" stroke-width="2" stroke-linecap="round"
+          stroke-dasharray="960" stroke-dashoffset="960"/>
+
+        <!-- 2010 -->
+        <circle cx="70" cy="80" r="6" fill="var(--bg)" stroke="var(--blue)" stroke-width="2"/>
+        <text x="70" y="112" text-anchor="middle" fill="var(--ink-dim)" font-family="IBM Plex Mono, monospace" font-size="13">2010</text>
+        <text x="70" y="60" text-anchor="middle" fill="var(--ink)" font-family="Inter, sans-serif" font-size="12" font-weight="600">Vào đại học</text>
+
+        <!-- 2014 -->
+        <circle cx="260" cy="80" r="6" fill="var(--bg)" stroke="var(--blue)" stroke-width="2"/>
+        <text x="260" y="112" text-anchor="middle" fill="var(--ink-dim)" font-family="IBM Plex Mono, monospace" font-size="13">2014</text>
+        <text x="260" y="60" text-anchor="middle" fill="var(--ink)" font-family="Inter, sans-serif" font-size="12" font-weight="600">Tốt nghiệp CNTT</text>
+
+        <!-- 2018 -->
+        <circle cx="450" cy="80" r="6" fill="var(--bg)" stroke="var(--amber)" stroke-width="2"/>
+        <text x="450" y="112" text-anchor="middle" fill="var(--ink-dim)" font-family="IBM Plex Mono, monospace" font-size="13">2018</text>
+        <text x="450" y="60" text-anchor="middle" fill="var(--ink)" font-family="Inter, sans-serif" font-size="12" font-weight="600">Gia nhập FTI</text>
+
+        <!-- 2021 -->
+        <circle cx="620" cy="80" r="6" fill="var(--bg)" stroke="var(--amber)" stroke-width="2"/>
+        <text x="620" y="112" text-anchor="middle" fill="var(--ink-dim)" font-family="IBM Plex Mono, monospace" font-size="13">'19–'24</text>
+        <text x="620" y="60" text-anchor="middle" fill="var(--ink)" font-family="Inter, sans-serif" font-size="12" font-weight="600">4 chứng chỉ quốc tế</text>
+
+        <!-- 2025 -->
+        <circle cx="800" cy="80" r="6" fill="var(--bg)" stroke="var(--blue)" stroke-width="2"/>
+        <text x="800" y="112" text-anchor="middle" fill="var(--ink-dim)" font-family="IBM Plex Mono, monospace" font-size="13">09/2025</text>
+        <text x="800" y="60" text-anchor="middle" fill="var(--ink)" font-family="Inter, sans-serif" font-size="12" font-weight="600">Trưởng phòng Kinh doanh</text>
+
+        <!-- now -->
+        <circle cx="960" cy="80" r="7" fill="var(--amber)" stroke="var(--bg)" stroke-width="2"/>
+        <text x="945" y="112" text-anchor="middle" fill="var(--amber)" font-family="IBM Plex Mono, monospace" font-size="13">2026</text>
+        <text x="945" y="60" text-anchor="middle" fill="var(--ink)" font-family="Inter, sans-serif" font-size="12" font-weight="600">IT Operations · ZMVN</text>
+      </svg>
+    </div>
+
+    <!-- Chapter I -->
+    <div class="chapter reveal">
+      <div class="grid md:grid-cols-12 gap-6 md:gap-10">
+        <div class="md:col-span-3">
+          <div class="chapter-num">I</div>
+          <div class="chapter-year mono text-sm mt-2">2010 — 2018</div>
+        </div>
+        <div class="md:col-span-9">
+          <h3 class="text-xl font-semibold mb-1">Nền tảng vận hành doanh nghiệp</h3>
+          <p class="text-sm mb-4" style="color:var(--blue)">Cử nhân CNTT, Đại học Tôn Đức Thắng · Thanh Bình Co., Ltd</p>
+          <p class="text-sm mb-5 max-w-2xl" style="color:var(--ink-dim)">
+            Sau khi tốt nghiệp, tôi làm việc tại Thanh Bình và đảm nhiệm nhiều đầu việc vận hành: kế toán kho, công nợ phải thu, chứng từ xuất nhập khẩu và điều phối giao hàng. Tôi cũng từng quản lý đội giao hàng 4 tài xế, khoảng 20 công nhân chế biến thủy sản và tham gia xây dựng quy trình SOP. Giai đoạn này giúp tôi hiểu hoạt động doanh nghiệp từ thực tế, trước khi tập trung phát triển chuyên môn CNTT.
+          </p>
+          <ul class="achieve-list space-y-2 text-sm" style="color:var(--ink-dim)">
+            <li>Đảm nhiệm các công việc kế toán kho, công nợ phải thu và chứng từ xuất nhập khẩu (LC, CO, QC).</li>
+            <li>Điều phối đội giao hàng gồm 4 tài xế và quản lý khoảng 20 công nhân chế biến thủy sản.</li>
+            <li>Tham gia xây dựng SOP, phối hợp giữa các bộ phận và theo dõi công việc vận hành hằng ngày.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Chapter II -->
+    <div class="chapter reveal">
+      <div class="grid md:grid-cols-12 gap-6 md:gap-10">
+        <div class="md:col-span-3">
+          <div class="chapter-num">II</div>
+          <div class="chapter-year mono text-sm mt-2">2018 — 2025</div>
+        </div>
+        <div class="md:col-span-9">
+          <h3 class="text-xl font-semibold mb-1">Rèn giũa chuyên môn hạ tầng</h3>
+          <p class="text-sm mb-4" style="color:var(--blue)">Nhân viên kỹ thuật — FPT Telecom International (FTI)</p>
+          <p class="text-sm mb-5 max-w-2xl" style="color:var(--ink-dim)">
+            Trong thời gian làm việc tại FTI, tôi tham gia triển khai hạ tầng CNTT cho khách hàng thuộc nhiều lĩnh vực như ngân hàng, bán lẻ và sản xuất — từ phòng máy chủ, Active Directory đến hệ thống giám sát. Tôi đồng thời hoàn thành các chứng chỉ chuyên môn của Microsoft về quản trị hệ thống và bảo mật.
+          </p>
+          <ul class="achieve-list space-y-2 text-sm mb-5" style="color:var(--ink-dim)">
+            <li>Triển khai dự án hạ tầng CNTT cho ngân hàng, khách sạn, bán lẻ, sản xuất và nông nghiệp công nghệ cao.</li>
+            <li>Triển khai Microsoft 365, Exchange Online và Microsoft Entra ID cho khách hàng doanh nghiệp.</li>
+            <li>Quản trị hạ tầng Windows Server: Active Directory, DNS, DHCP và phòng máy chủ.</li>
+            <li>Phối hợp triển khai các dự án cho khách hàng doanh nghiệp, xử lý sự cố và hỗ trợ vận hành sau bàn giao.</li>
+            <li>Đạt 4 chứng chỉ chuyên môn: MCSA, MS-500, AZ-800, AZ-500.</li>
+          </ul>
+          <div class="flex flex-wrap gap-2 mb-8">
+            <span class="cert-mini-chip">MCSA</span>
+            <span class="cert-mini-chip">MS-500</span>
+            <span class="cert-mini-chip">AZ-800</span>
+            <span class="cert-mini-chip">AZ-500</span>
+          </div>
+
+          <p class="text-xs uppercase tracking-wide mb-4" style="color:var(--ink-dim); letter-spacing:0.05em;">Dự án tiêu biểu trong giai đoạn này</p>
+          <div class="grid md:grid-cols-3 gap-4">
+            <div class="subproject-card p-5">
+              <h4 class="font-semibold text-sm mb-1">Quản lý Tài sản &amp; Triển khai</h4>
+              <p class="text-xs mb-3" style="color:var(--amber)">Mon Hue Restaurant Co., Ltd</p>
+              <p class="text-xs" style="color:var(--ink-dim)">Quản lý vòng đời tài sản CNTT cho chuỗi nhà hàng, triển khai hạ tầng cho chi nhánh mới trước khai trương.</p>
+            </div>
+            <div class="subproject-card p-5">
+              <h4 class="font-semibold text-sm mb-1">Kỹ sư hỗ trợ CNTT</h4>
+              <p class="text-xs mb-3" style="color:var(--blue)">United Overseas Bank (UOB)</p>
+              <p class="text-xs" style="color:var(--ink-dim)">Hỗ trợ hơn 100 người dùng cuối trong môi trường ngân hàng, quản lý Active Directory, đảm bảo SLA.</p>
+            </div>
+            <div class="subproject-card p-5">
+              <h4 class="font-semibold text-sm mb-1">Điều phối triển khai hạ tầng</h4>
+              <p class="text-xs mb-3" style="color:var(--blue)">Đà Lạt Milk &amp; Fairmont</p>
+              <p class="text-xs" style="color:var(--ink-dim)">Điều phối 3 nhân sự và phối hợp 2 nhà thầu phụ trong quá trình triển khai dự án.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Chapter III -->
+    <div class="chapter reveal">
+      <div class="grid md:grid-cols-12 gap-6 md:gap-10">
+        <div class="md:col-span-3">
+          <div class="chapter-num">III</div>
+          <div class="chapter-year mono text-sm mt-2">09/2025 — 2026</div>
+        </div>
+        <div class="md:col-span-9">
+          <h3 class="text-xl font-semibold mb-1">Dẫn dắt dự án, mở rộng tầm nhìn</h3>
+          <p class="text-sm mb-4" style="color:var(--blue)">Trưởng phòng Kinh doanh — Công ty TNHH Giải pháp NTG</p>
+          <p class="text-sm mb-5 max-w-2xl" style="color:var(--ink-dim)">
+            Tại NTG, tôi chuyển từ công việc triển khai trực tiếp sang điều phối dự án, làm việc với khách hàng, đội kỹ thuật và nhà thầu phụ. Tôi theo sát phạm vi, tiến độ, chi phí và chất lượng công việc, đồng thời trực tiếp xử lý các vấn đề phát sinh trong quá trình triển khai.
+          </p>
+          <ul class="achieve-list space-y-2 text-sm" style="color:var(--ink-dim)">
+            <li>Điều phối các dự án hạ tầng CNTT và hệ thống điện nhẹ (ELV), từ khảo sát, chuẩn bị phương án đến triển khai và bàn giao.</li>
+            <li>Quản lý nhóm 3 nhân sự và phối hợp 2 nhà thầu phụ trong các dự án Đà Lạt Milk và Fairmont.</li>
+            <li>Theo dõi phạm vi, tiến độ, chất lượng và chi phí; làm việc trực tiếp với khách hàng, nhà cung cấp và đội kỹ thuật.</li>
+            <li>Hoàn tất bàn giao công việc trước khi chuyển sang vai trò tại ZMVN.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Chapter IV -->
+    <div class="chapter reveal">
+      <div class="grid md:grid-cols-12 gap-6 md:gap-10">
+        <div class="md:col-span-3">
+          <div class="chapter-num">IV</div>
+          <div class="chapter-year mono text-sm mt-2">09/2026 — Hiện tại</div>
+        </div>
+        <div class="md:col-span-9">
+          <h3 class="text-xl font-semibold mb-1">Chủ động xây dựng và vận hành IT</h3>
+          <p class="text-sm mb-4" style="color:var(--blue)">IT Support &amp; IT Operations — Công ty TNHH Quảng cáo và Dịch vụ ZM (ZMVN)</p>
+          <p class="text-sm mb-5 max-w-2xl" style="color:var(--ink-dim)">
+            Tại ZMVN, tôi là đầu mối IT duy nhất tại Việt Nam, phụ trách hỗ trợ người dùng và vận hành hạ tầng tại văn phòng. Khi nhận thấy quy trình còn thiếu công cụ theo dõi, tôi chủ động xây dựng giải pháp, trực tiếp triển khai và theo sát đến khi được đưa vào sử dụng.
+          </p>
+          <ul class="achieve-list space-y-2 text-sm" style="color:var(--ink-dim)">
+            <li>Xây dựng và đưa vào sử dụng ZERO IT Operations Portal để tập trung theo dõi hạ tầng và tình trạng vận hành.</li>
+            <li>Tích hợp API MikroTik vào ZERO IT Operations Portal; giám sát router, UniFi U7 Pro, băng thông và một PC chuyên dùng cho livestream để theo dõi độ ổn định của hoạt động phát trực tiếp.</li>
+            <li>Xây dựng và đưa vào sử dụng phần mềm quản lý tài sản CNTT cho 45 nhân viên; hỗ trợ in biểu mẫu khi onboarding, offboarding và thực hiện kiểm kê tài sản theo quý.</li>
+            <li>Trực tiếp vẽ sơ đồ topology và cấu hình máy chủ Ubuntu; phối hợp với các nhà cung cấp để triển khai môi trường thử nghiệm trên Alibaba Cloud VPS, Oncall và FPT VM Cloud.</li>
+            <li>Tự triển khai mô hình kiểm thử: máy chủ Ubuntu tại Việt Nam tiếp nhận kết nối và kết nối site-to-site VPN tới máy chủ tại Mỹ qua Cloudflare để đánh giá độ ổn định; trực tiếp theo dõi và xử lý các vấn đề phát sinh.</li>
+            <li>Phối hợp với đội ngũ Global, vendor và các bộ phận liên quan; hỗ trợ thêm các công việc về tài khoản, hệ thống HRM/Lark và quy trình nhân sự.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="ky-nang" class="container-max px-6 md:px-10 py-16 md:py-20">
+    <h2 class="serif text-2xl md:text-3xl mb-10 reveal">Kỹ năng chuyên môn</h2>
+
+    <div class="space-y-8">
+      <div class="reveal">
+        <div class="skill-group-label mb-3">Hạ tầng CNTT</div>
+        <div class="flex flex-wrap gap-2.5">
+          <span class="skill-pill">Windows Server</span>
+          <span class="skill-pill">Active Directory</span>
+          <span class="skill-pill">DNS / DHCP</span>
+          <span class="skill-pill">Mạng LAN/WAN</span>
+          <span class="skill-pill">Microsoft 365</span>
+          <span class="skill-pill">Exchange Online</span>
+          <span class="skill-pill">CCTV &amp; Kiểm soát ra vào</span>
+          <span class="skill-pill">MikroTik RouterOS</span>
+          <span class="skill-pill">Ubuntu Linux</span>
+          <span class="skill-pill">Cloud VPS</span>
+          <span class="skill-pill">Network Topology</span>
+          <span class="skill-pill">Network Monitoring</span>
+          <span class="skill-pill">UniFi U7 Pro</span>
+          <span class="skill-pill">API Integration</span>
+          <span class="skill-pill">Bandwidth Monitoring</span>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="skill-group-label mb-3">Quản lý dự án</div>
+        <div class="flex flex-wrap gap-2.5">
+          <span class="skill-pill">Lập kế hoạch dự án</span>
+          <span class="skill-pill">Dự toán BOQ</span>
+          <span class="skill-pill">Giám sát tiến độ &amp; ngân sách</span>
+          <span class="skill-pill">Điều phối nhà thầu phụ</span>
+          <span class="skill-pill">Dự án môi trường sản xuất</span>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="skill-group-label mb-3">Bảo mật &amp; Vận hành liên tục</div>
+        <div class="flex flex-wrap gap-2.5">
+          <span class="skill-pill">Kế hoạch BCP</span>
+          <span class="skill-pill">Xử lý sự cố dưới áp lực</span>
+          <span class="skill-pill">Chuẩn hóa hạ tầng</span>
+          <span class="skill-pill">Chuyển đổi số</span>
+          <span class="skill-pill">IT Asset Management</span>
+          <span class="skill-pill">Vendor Coordination</span>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="skill-group-label mb-3">Hệ thống doanh nghiệp</div>
+        <div class="flex flex-wrap gap-2.5">
+          <span class="skill-pill">Tích hợp ERP</span>
+          <span class="skill-pill">MES</span>
+          <span class="skill-pill">BMS &amp; M&amp;E</span>
+          <span class="skill-pill">Hạ tầng sản xuất</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS: TROPHY CASE -->
+  <section id="chung-chi" class="container-max px-6 md:px-10 py-16 md:py-20">
+    <div class="reveal mb-10">
+      <p class="mono text-sm mb-2" style="color:var(--amber)">Thành quả được công nhận</p>
+      <h2 class="serif text-2xl md:text-3xl">Chứng chỉ chuyên môn</h2>
+      <p class="text-sm mt-3 max-w-2xl" style="color:var(--ink-dim)">
+        Các chứng chỉ Microsoft về quản trị hệ thống, bảo mật và hạ tầng hybrid, phản ánh những mảng chuyên môn tôi đã học tập và áp dụng trong công việc. Thông tin chứng chỉ có thể được xác minh trực tuyến qua hệ thống chính thức của đơn vị cấp.
+      </p>
+    </div>
+
+    <div class="trophy-case p-6 md:p-10 reveal">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="trophy-card p-5">
+          <div class="flex items-start gap-4 mb-4">
+            <div class="trophy-seal"><div class="trophy-seal-code">MCSA</div></div>
+          </div>
+          <h4 class="font-semibold text-sm mb-1">Microsoft Certified Solutions Associate</h4>
+          <p class="text-xs" style="color:var(--ink-dim)">Xác nhận năng lực quản trị hệ thống Windows Server nền tảng cho hạ tầng doanh nghiệp.</p>
+        </div>
+        <div class="trophy-card p-5">
+          <div class="flex items-start gap-4 mb-4">
+            <div class="trophy-seal"><div class="trophy-seal-code">MS-500</div></div>
+          </div>
+          <h4 class="font-semibold text-sm mb-1">Security Administrator Associate</h4>
+          <p class="text-xs" style="color:var(--ink-dim)">Chuyên môn bảo mật danh tính, thiết bị và dữ liệu trong hệ sinh thái Microsoft 365.</p>
+        </div>
+        <div class="trophy-card p-5">
+          <div class="flex items-start gap-4 mb-4">
+            <div class="trophy-seal"><div class="trophy-seal-code">AZ-800</div></div>
+          </div>
+          <h4 class="font-semibold text-sm mb-1">Windows Server Hybrid Administrator</h4>
+          <p class="text-xs" style="color:var(--ink-dim)">Quản trị hạ tầng Windows Server lai (hybrid) giữa on-premise và Azure.</p>
+        </div>
+        <div class="trophy-card p-5">
+          <div class="flex items-start gap-4 mb-4">
+            <div class="trophy-seal"><div class="trophy-seal-code">AZ-500</div></div>
+          </div>
+          <h4 class="font-semibold text-sm mb-1">Azure Security Engineer Associate</h4>
+          <p class="text-xs" style="color:var(--ink-dim)">Triển khai và vận hành các kiểm soát bảo mật trên nền tảng đám mây Azure.</p>
+        </div>
+      </div>
+
+      <div class="mt-8 pt-8" style="border-top:1px solid var(--line);">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div>
+            <h4 class="font-semibold text-sm mb-1">PMP® — Project Management Professional</h4>
+            <p class="text-xs" style="color:var(--ink-dim)">Đang trong quá trình ôn luyện để đạt chứng chỉ quản lý dự án được công nhận toàn cầu.</p>
+          </div>
+          <span class="pmp-status">Đang ôn luyện · Chưa phải chứng chỉ đã đạt</span>
+        </div>
+        <p class="text-xs mt-6" style="color:var(--ink-dim)">
+          Ngoài ra: Chứng chỉ Quản lý An toàn công trường (Construction Site Manager Training) và Chứng chỉ An toàn Vệ sinh Lao động (OSH Training).
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="container-max px-6 md:px-10 py-4 md:py-8 pb-16 md:pb-20">
+    <h2 class="serif text-2xl md:text-3xl mb-8 reveal">Giáo dục</h2>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="role-card p-5 reveal" style="background:var(--panel); border:1px solid var(--line); border-radius:14px;">
+        <div class="flex justify-between items-baseline flex-wrap gap-2">
+          <h3 class="font-semibold text-sm">Cử nhân Công nghệ Thông tin</h3>
+          <span class="mono text-xs" style="color:var(--ink-dim)">2010–2014</span>
+        </div>
+        <p class="text-sm mt-1" style="color:var(--blue)">Đại học Tôn Đức Thắng</p>
+      </div>
+      <div class="role-card p-5 reveal" style="background:var(--panel); border:1px solid var(--line); border-radius:14px;">
+        <div class="flex justify-between items-baseline flex-wrap gap-2">
+          <h3 class="font-semibold text-sm">Cử nhân Ngôn ngữ Anh</h3>
+          <span class="mono text-xs" style="color:var(--ink-dim)">2022–2025</span>
+        </div>
+        <p class="text-sm mt-1" style="color:var(--blue)">Đại học Cần Thơ</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="lien-he" class="container-max px-6 md:px-10 py-20 md:py-28 text-center">
+    <p class="mono text-sm mb-4 reveal" style="color:var(--amber)">Sẵn sàng cho vai trò tiếp theo</p>
+    <a href="mailto:thanh@vincent.io.vn" class="big-email reveal">thanh@vincent.io.vn</a>
+    <div class="flex flex-wrap justify-center gap-6 mt-8 reveal">
+      <a href="tel:+84778880792" class="nav-link text-sm">+84 778 880 792</a>
+      <span class="text-sm" style="color:var(--line)">|</span>
+      <a href="https://www.linkedin.com/in/%C4%91an-thanh-tr%E1%BA%A7n-55804a1b3/" target="_blank" rel="noopener noreferrer" class="nav-link text-sm">LinkedIn ↗</a>
+      <span class="text-sm" style="color:var(--line)">|</span>
+      <span class="mono text-sm" style="color:var(--ink-dim)">TP. Hồ Chí Minh, Việt Nam</span>
+    </div>
+  </section>
+
+  <footer class="container-max px-6 md:px-10 py-8 flex flex-col md:flex-row items-center justify-between gap-3" style="border-top:1px solid var(--line);">
+    <p class="text-xs" style="color:var(--ink-dim)">© 2026 Trần Đan Thanh · Portfolio cá nhân</p>
+    <div class="flex items-center gap-2">
+      <span class="status-dot"></span>
+      <span class="mono text-xs" style="color:var(--ink-dim)">Sẵn sàng nhận việc mới</span>
+    </div>
+  </footer>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
