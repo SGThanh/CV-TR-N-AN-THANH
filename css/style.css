@@ -646,4 +646,15 @@ html.intro-hold .hero-section .reveal{opacity:0!important;transform:translateY(1
 }
 @media (prefers-reduced-motion:reduce){
   .li-ripple{display:none}
+}/* Mobile certificate cards: subtle stagger, lift and seal glow */
+@media(max-width:767px){
+  #chung-chi .trophy-case{padding:16px!important}
+  #chung-chi .trophy-case .grid{grid-template-columns:minmax(0,1fr)!important;gap:14px!important}
+  #chung-chi .trophy-card{position:relative;overflow:hidden;border-radius:16px;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease;animation:certMobileIn .55s ease both;animation-delay:calc(var(--i,0)*90ms)}
+  #chung-chi .trophy-card:active{transform:scale(.985);border-color:rgba(114,214,160,.55);box-shadow:0 8px 24px rgba(114,214,160,.08)}
+  #chung-chi .trophy-seal{animation:certSealGlow 3.8s ease-in-out infinite;animation-delay:calc(var(--i,0)*140ms)}
+  #chung-chi .trophy-card h4{line-height:1.5}
 }
+@keyframes certMobileIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes certSealGlow{0%,100%{box-shadow:0 0 0 rgba(114,214,160,0)}50%{box-shadow:0 0 12px rgba(114,214,160,.13)}}
+@media(prefers-reduced-motion:reduce){#chung-chi .trophy-card,#chung-chi .trophy-seal{animation:none!important;transition:none!important}}
