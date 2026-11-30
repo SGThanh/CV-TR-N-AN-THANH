@@ -658,3 +658,24 @@ html.intro-hold .hero-section .reveal{opacity:0!important;transform:translateY(1
 @keyframes certMobileIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
 @keyframes certSealGlow{0%,100%{box-shadow:0 0 0 rgba(114,214,160,0)}50%{box-shadow:0 0 12px rgba(114,214,160,.13)}}
 @media(prefers-reduced-motion:reduce){#chung-chi .trophy-card,#chung-chi .trophy-seal{animation:none!important;transition:none!important}}
+
+/* Fix timeline/device clipping + stronger certificate interaction */
+#hanh-trinh .reveal.mb-16, #hanh-trinh .reveal.mb-20 { overflow-x:auto!important; }
+#milestone-svg { display:block; max-width:100%; }
+.network-showcase-frame { height:560px!important; overflow:hidden!important; }
+.network-showcase-frame iframe { height:900px!important; }
+@media(max-width:767px){
+  #hanh-trinh .reveal.mb-16, #hanh-trinh .reveal.mb-20 { padding-bottom:8px; }
+  #milestone-svg { min-width:600px!important; }
+  .network-showcase-frame { height:590px!important; }
+  .network-showcase-frame iframe { height:900px!important; }
+}
+#chung-chi .trophy-card{position:relative;overflow:hidden;transition:transform .32s ease,border-color .32s ease,box-shadow .32s ease;animation:certEntrance .65s ease both;animation-delay:calc(var(--i,0)*120ms)}
+#chung-chi .trophy-card:before{content:'';position:absolute;inset:-120% -40%;background:linear-gradient(110deg,transparent 42%,rgba(255,255,255,.10) 50%,transparent 58%);transform:translateX(-70%);pointer-events:none}
+#chung-chi .trophy-card:hover{transform:translateY(-7px);border-color:rgba(114,214,160,.55);box-shadow:0 18px 40px rgba(114,214,160,.12)}
+#chung-chi .trophy-card:hover:before{animation:certShine .9s ease forwards}
+#chung-chi .trophy-seal{transition:transform .35s ease,filter .35s ease}
+#chung-chi .trophy-card:hover .trophy-seal{transform:rotate(-8deg) scale(1.08);filter:drop-shadow(0 0 10px rgba(114,214,160,.22))}
+@keyframes certEntrance{from{opacity:0;transform:translateY(20px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes certShine{to{transform:translateX(70%)}}
+@media(prefers-reduced-motion:reduce){#chung-chi .trophy-card,#chung-chi .trophy-card:before,#chung-chi .trophy-seal{animation:none!important;transition:none!important}}
